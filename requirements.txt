@@ -1,0 +1,7 @@
+# Minimal runtime packages for the L128 scripts.
+# Torch/CUDA should usually be installed through the existing conda env:
+# C:\ProgramData\anaconda3\envs\pointnet2_ver2
+numpy
+matplotlib
+torch
+

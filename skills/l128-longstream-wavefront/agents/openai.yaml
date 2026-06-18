@@ -1,0 +1,7 @@
+interface:
+  display_name: "L128 Longstream Wavefront"
+  short_description: "Passive L128 wavefront workflows"
+  default_prompt: "Use $l128-longstream-wavefront to build L128 passive wavefront caches and run long-stream training smoke tests."
+policy:
+  allow_implicit_invocation: true
+

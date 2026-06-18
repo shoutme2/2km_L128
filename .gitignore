@@ -1,0 +1,41 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# Generated L128 caches, datasets, and results
+cache_l128/
+results_*/
+datasets/
+tmp*/
+sample_*.npz
+*.npz
+*.npy
+*.zarr/
+
+# Large archives and generated bundles
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# Local plotting/runtime caches
+.matplotlib_cache/
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional local secrets/config overrides
+*.local.bat
+*.local.ps1
+*.local.json
+

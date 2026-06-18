@@ -1,0 +1,16 @@
+name: "l128-longstream-wavefront"
+display_name: "L128 Longstream Wavefront"
+description: "Project-local agent profile for passive L128 wavefront cache building, zrange baseline replay, raw-SWIR temporal models, causal longstream models, and zbase-anchored context evaluation."
+default_workdir: "C:\\Users\\yk\\wavefront\\2km\\L128"
+python: "C:\\ProgramData\\anaconda3\\envs\\pointnet2_ver2\\python.exe"
+local_dataset: "C:\\Users\\yk\\wavefront\\2km\\temp_data_gen\\tmp_n1000_2000m_128L"
+primary_skill: "skills/l128-longstream-wavefront"
+local_smoke:
+  - "RUN_00_SMOKE_BUILD_L128_CACHE.bat"
+  - "RUN_00_SMOKE_L128_LONGSTREAM_MODEL.bat"
+runtime_rules:
+  - "Use only noisy SWIR/QPD/APD/env/sensor runtime inputs for models."
+  - "Use Zernike and phase metric arrays only as targets/evaluation."
+  - "Keep splits sequence-disjoint and do not cross sequence boundaries in windows."
+  - "Run baseline replay before interpreting longstream model results."
+
